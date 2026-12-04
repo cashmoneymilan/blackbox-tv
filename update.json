@@ -1,1 +1,1 @@
-{"versionCode": 16, "versionName": "1.4.1", "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.4.1/BlackBox-TV.apk", "notes": "Sync fixes (fresh show progress, watched episodes, immediate save) and automatic episode volume leveling."}
+{"versionCode": 17, "versionName": "1.4.2", "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.4.2/BlackBox-TV.apk", "notes": "Fixes the screensaver starting during the next episode in a binge."}
