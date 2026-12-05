@@ -1,1 +1,1 @@
-{"versionCode": 17, "versionName": "1.4.2", "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.4.2/BlackBox-TV.apk", "notes": "Fixes the screensaver starting during the next episode in a binge."}
+{"versionCode": 18, "versionName": "1.4.3", "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.4.3/BlackBox-TV.apk", "notes": "Fixes 'No playable streams' on Play, smarter switching when a stream dies, clearer error messages, crash logging."}
