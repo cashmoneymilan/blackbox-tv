@@ -1,1 +1,1 @@
-{"versionCode": 18, "versionName": "1.4.3", "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.4.3/BlackBox-TV.apk", "notes": "Fixes 'No playable streams' on Play, smarter switching when a stream dies, clearer error messages, crash logging."}
+{"versionCode": 19, "versionName": "1.4.4", "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.4.4/BlackBox-TV.apk", "notes": "Fixes AIOStreams timeouts on TV (prefers IPv4, faster failover to other sources), clearer connection errors."}
