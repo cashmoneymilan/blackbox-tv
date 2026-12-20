@@ -1,1 +1,6 @@
-{"versionCode": 23, "versionName": "1.5.1", "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.5.1/BlackBox-TV.apk", "notes": "Fixes the Settings focus jump when checking for updates and improves AIOStreams error reporting."}
+{
+  "versionCode": 24,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.5.2/BlackBox-TV.apk",
+  "notes": "Continue Watching cards now jump straight into playback, faster cold starts from Projectivy Watch Next, and Next Episode stays in the player with automatic retry instead of exiting to the show menu."
+}
