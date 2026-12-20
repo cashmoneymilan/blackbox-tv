@@ -1,1 +1,1 @@
-{"versionCode": 21, "versionName": "1.4.6", "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.4.6/BlackBox-TV.apk", "notes": "Sound now comes back after you leave BlackBox and return. Playback pauses when you go to the Home screen and resumes when you come back."}
+{"versionCode": 22, "versionName": "1.5.0", "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.5.0/BlackBox-TV.apk", "notes": "Adds Google TV Continue Watching integration (Watch Next) alongside all 1.4.6 audio and playback fixes."}
