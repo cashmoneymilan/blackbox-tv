@@ -1,6 +1,1 @@
-{
-  "versionCode": 24,
-  "versionName": "1.5.2",
-  "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.5.2/BlackBox-TV.apk",
-  "notes": "Continue Watching cards now jump straight into playback, faster cold starts from Projectivy Watch Next, and Next Episode stays in the player with automatic retry instead of exiting to the show menu."
-}
+{"versionCode": 25, "versionName": "1.5.3", "apkUrl": "https://github.com/cashmoneymilan/blackbox-tv/releases/download/v1.5.3/BlackBox-TV.apk", "notes": "Hardened AIOStreams rate-limit handling (10-minute stream cache, request deduplication, automatic Retry-After retries, no duplicate prefetch calls) and upgraded recommendations with Stremio Cloud likes sync."}
